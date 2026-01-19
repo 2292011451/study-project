@@ -1,0 +1,391 @@
+单词/短语,中文翻译,词性
+good,好的,adj.
+morning,早晨,n.
+"Good morning!",早上好!,interjection
+hi,你好,int.
+hello,你好,int.
+afternoon,下午,n.
+"Good afternoon!",下午好!,interjection
+evening,晚上,n.
+"Good evening!",晚上好!,interjection
+how,如何,adv.
+are,是,v.
+you,你/你们,pron.
+"How are you?",你好吗?,phrase
+I,我,pron.
+am,是,v.
+fine,好的,adj.
+thanks,谢谢,interj./n.
+OK,好的,adj./adv.
+what,什么,pron.
+is,是,v.
+this,这个,pron.
+in,在...里,prep.
+English,英语,n./adj.
+"in English",用英语,phrase
+map,地图,n.
+cup,杯子,n.
+ruler,尺子,n.
+pen,钢笔,n.
+orange,橙色的/橙子,adj./n.
+jacket,夹克,n.
+key,钥匙,n.
+quilt,被子,n.
+it,它,pron.
+a,一个,art.
+that,那个,pron.
+spell,拼写,v.
+please,请,interj.
+color,颜色,n.
+red,红色,adj./n.
+yellow,黄色,adj./n.
+green,绿色,adj./n.
+blue,蓝色,adj./n.
+black,黑色,adj./n.
+white,白色,adj./n.
+purple,紫色,adj./n.
+brown,棕色,adj./n.
+the,这/那,art.
+now,现在,adv.
+see,看见,v.
+can,能,modal v.
+say,说,v.
+name,名字,n.
+nice,美好的,adj.
+to,到,prep.
+meet,遇见,v.
+too,也,adv.
+your,你的,adj.
+Ms.,女士,n.
+his,他的,pron.
+and,和,conj.
+her,她的,pron.
+yes,是,interj.
+she,她,pron.
+he,他,pron.
+no,不,interj.
+not,不,adv.
+zero,零,num.
+one,一,num.
+two,二,num.
+three,三,num.
+four,四,num.
+five,五,num.
+six,六,num.
+seven,七,num.
+eight,八,num.
+nine,九,num.
+telephone,电话,n.
+number,数字,n.
+phone,电话,n.
+"telephone/phone number",电话号码,n.
+first,第一,adj.
+"first name",名,n.
+last,最后的,adj.
+"last name",姓,n.
+friend,朋友,n.
+China,中国,proper n.
+middle,中间的,adj.
+school,学校,n.
+"middle school",中学,n.
+sister,姐妹,n.
+mother,母亲,n.
+father,父亲,n.
+parent,父母,n.
+brother,兄弟,n.
+grandmother,祖母,n.
+grandfather,祖父,n.
+grandparent,祖父母,n.
+family,家庭,n.
+those,那些,pron.
+who,谁,pron.
+Oh,哦,interj.
+these,这些,pron.
+they,他们,pron.
+well,好,adv.
+have,有,v.
+"Have a good day!",祝你愉快!,phrase
+bye,再见,int.
+son,儿子,n.
+cousin,堂兄弟姐妹,n.
+grandpa,爷爷,n.
+mom,妈妈,n.
+aunt,阿姨,n.
+grandma,奶奶,n.
+dad,爸爸,n.
+uncle,叔叔,n.
+daughter,女儿,n.
+here,这里,adv.
+photo,照片,n.
+of,的,prep.
+next,下一个,adj.
+picture,图片,n.
+girl,女孩,n.
+dog,狗,n.
+pencil,铅笔,n.
+book,书,n.
+eraser,橡皮,n.
+box,盒子,n.
+"pencil box",铅笔盒,n.
+schoolbag,书包,n.
+dictionary,字典,n.
+his,他的,pron.
+mine,我的,pron.
+hers,她的,pron.
+excuse,借口/n.,v.
+me,我,pron.
+"excuse me",打扰一下,phrase
+thank,感谢,v.
+teacher,老师,n.
+about,关于,prep.
+"What about...?",...怎么样?,phrase
+yours,你的/你们的,pron.
+for,为了,prep.
+"thank you for...",因...而感谢你,phrase
+help,帮助,v./n.
+welcome,欢迎,v./n.
+"You're welcome.",不客气,phrase
+baseball,棒球,n.
+watch,手表/n.,v.
+computer,计算机,n.
+game,游戏,n.
+card,卡片,n.
+"ID card",身份证,n.
+notebook,笔记本,n.
+ring,戒指,n.
+bag,包,n.
+in,在...里面,prep.
+library,图书馆,n.
+ask,问,v.
+"ask... for...",向...要...,phrase
+find,找到,v.
+some,一些,det.
+classroom,教室,n.
+e-mail,电子邮件,n./v.
+at,在,prep.
+call,打电话,v./n.
+lost,丢失的,adj.
+must,必须,modal v.
+set,集合,n.
+"a set of",一套,phrase
+where,哪里,adv.
+table,桌子,n.
+bed,床,n.
+bookcase,书柜,n.
+sofa,沙发,n.
+chair,椅子,n.
+on,在...上面,prep.
+under,在...下面,prep.
+come,来,v.
+"come on",加油,phrase
+desk,桌子,n.
+think,想,v.
+room,房间,n.
+their,他们的,pron.
+hat,帽子,n.
+head,头,n.
+yeah,是的,interj.
+know,知道,v.
+radio,收音机,n.
+clock,钟,n.
+tape,磁带,n.
+player,播放器,n.
+"tape player",录音机,n.
+model,模型,n.
+plane,飞机,n.
+"model plane",飞机模型,n.
+tidy,整洁的,adj.
+but,但是,conj.
+our,我们的,adj.
+everywhere,到处,adv.
+always,总是,adv.
+do,做,v.
+have,有,v.
+tennis,网球,n.
+ball,球,n.
+ping-pong,乒乓球,n.
+bat,球拍,n.
+soccer,足球,n.
+"soccer ball",足球,n.
+volleyball,排球,n.
+basketball,篮球,n.
+hey,嘿,interj.
+let,让,v.
+us,我们,pron.
+"let's = let us",让我们,phrase
+go,去,v.
+we,我们,pron.
+late,迟到的,adj.
+has,有,v.
+get,得到,v.
+great,很棒的,adj.
+play,玩,v.
+sound,听起来,v./n.
+interesting,有趣的,adj.
+boring,无聊的,adj.
+fun,有趣的,adj./n.
+difficult,困难的,adj.
+relaxing,令人放松的,adj.
+watch,观看,v.
+TV,电视,n.
+"watch TV",看电视,phrase
+same,相同的,adj.
+love,爱,v./n.
+with,和,prep.
+sport,运动,n.
+them,他们,pron.
+only,仅仅,adv.
+like,喜欢,v.
+easy,容易的,adj.
+after,在...之后,prep.
+class,班级,n.
+classmate,同班同学,n.
+banana,香蕉,n.
+hamburger,汉堡包,n.
+tomato,西红柿,n.
+ice-cream,冰淇淋,n.
+salad,沙拉,n.
+strawberry,草莓,n.
+pear,梨,n.
+milk,牛奶,n.
+bread,面包,n.
+birthday,生日,n.
+dinner,晚餐,n.
+week,周,n.
+"think about",考虑,phrase
+food,食物,n.
+sure,当然,adv.
+"How about...?",...怎么样?,phrase
+burger,汉堡,n.
+vegetable,蔬菜,n.
+fruit,水果,n.
+right,正确的,adj.
+apple,苹果,n.
+then,然后,adv.
+egg,鸡蛋,n.
+carrot,胡萝卜,n.
+rice,米饭,n.
+chicken,鸡肉,n.
+so,因此,adv.
+breakfast,早餐,n.
+lunch,午餐,n.
+star,明星,n.
+eat,吃,v.
+well,好,adv.
+habit,习惯,n.
+healthy,健康的,adj.
+really,真地,adv.
+question,问题,n.
+want,想要,v.
+be,是,v.
+fat,胖的,adj.
+much,很多,pron.
+"How much...?",多少钱...,phrase
+sock,袜子,n.
+T-shirt,T恤,n.
+shorts,短裤,n.
+sweater,毛衣,n.
+trousers,裤子,n.
+shoe,鞋,n.
+skirt,裙子,n.
+dollar,美元,n.
+big,大的,adj.
+small,小的,adj.
+short,短的,adj.
+long,长的,adj.
+woman,女人,n.
+"Can I help you?",我能帮你吗?,phrase
+need,需要,v.
+look,看,v.
+pair,双,n.
+take,拿,v.
+"Here you are.",给你,phrase
+ten,十,num.
+eleven,十一,num.
+twelve,十二,num.
+thirteen,十三,num.
+fifteen,十五,num.
+eighteen,十八,num.
+twenty,二十,num.
+thirty,三十,num.
+Mr.,先生,n.
+clothes,衣服,n.
+store,商店,n.
+buy,买,v.
+sale,销售,n.
+sell,卖,v.
+all,全部,det.
+very,非常,adv.
+price,价格,n.
+boy,男孩,n.
+"a pair of",一双,phrase
+when,什么时候,adv.
+month,月份,n.
+January,一月,n.
+February,二月,n.
+March,三月,n.
+April,四月,n.
+May,五月,n.
+June,六月,n.
+July,七月,n.
+August,八月,n.
+September,九月,n.
+October,十月,n.
+November,十一月,n.
+December,十二月,n.
+happy,快乐的,adj.
+"Happy birthday!",生日快乐!,phrase
+old,老的,adj.
+"How old...?",...多大了?,phrase
+party,聚会,n.
+"See you!",再见!,phrase
+first,第一,ord.
+second,第二,ord.
+third,第三,ord.
+fifth,第五,ord.
+eighth,第八,ord.
+ninth,第九,ord.
+twelfth,第十二,ord.
+twentieth,第二十,ord.
+test,测试,n.
+trip,旅行,n.
+art,艺术,n.
+festival,节日,n.
+dear,亲爱的,adj.
+student,学生,n.
+thing,事物,n.
+term,学期,n.
+busy,忙碌的,adj.
+time,时间,n.
+"Have a good time!",玩得开心!,phrase
+there,那里,adv.
+favorite,最喜欢的,adj.
+subject,科目,n.
+science,科学,n.
+P.E.,体育,n.
+music,音乐,n.
+math,数学,n.
+Chinese,中文,n.
+geography,地理,n.
+history,历史,n.
+why,为什么,adv.
+because,因为,conj.
+Monday,星期一,n.
+Friday,星期五,n.
+Saturday,星期六,n.
+"for sure",确实,phrase
+free,空闲的,adj.
+cool,酷的,adj.
+Tuesday,星期二,n.
+Wednesday,星期三,n.
+Thursday,星期四,n.
+Sunday,星期日,n.
+A.M.,上午,abbr.
+P.M.,下午,abbr.
+useful,有用的,adj.
+from,从,prep.
+"from...to....",从...到...,phrase
+Mrs.,夫人,n.
+finish,完成,v.
+lesson,课,n.
+hour,小时,n.
